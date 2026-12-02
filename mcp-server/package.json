@@ -11,10 +11,10 @@
         "build"
     ],
     "dependencies": {
-        "@modelcontextprotocol/sdk": "^1.29.0",
+        "@modelcontextprotocol/sdk": "^1.32.0",
         "dotenv": "^17.4.2",
         "xrpl": "^4.6.0",
-        "zod": "^4.4.3"
+        "zod": "^4.6.6"
     },
     "devDependencies": {
         "@types/node": "^25.9.1",
